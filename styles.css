@@ -13,3 +13,72 @@ Secondary Colors:
 - Pink:       #F16061
 
 */
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333; /* Dark text for readability */
+	background-color: #383B36;
+    margin: 0;
+}
+
+nav {
+	border-bottom: 0.5px solid #333;
+}
+
+#logo {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: 1em;
+}
+
+#logoimg {
+    width: 5rem;
+	height: auto;
+}
+
+#dropletbutton {
+  	font-family: monsserat, sans-serif;
+	background-color: #FFC907; /* Charity: water yellow */
+	color: #333;
+	border: none;
+  	font-weight: bold;
+	margin: 1rem;
+	font-size: 1 em;
+	border-radius: 5px;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+#droplet {
+ 	width: 2rem;
+  	height: auto;
+	justify-content: start;
+}
+
+#dropletbutton:hover {
+	background-color: #e6b006; /* Darker yellow on hover */
+}
+
+main {
+	display:flex;
+}
+
+#gameboard {
+	justify-content: flex-start;
+	background-color: #f9f9f9; /* Light background for the game board */
+	border: 2px solid #2E9DF7; /* Charity: water blue border */
+	padding: 20px;
+	width: 30rem;
+	height: 30rem;
+}
+
+#messageboard {
+	background-color: #FFC907; /* Charity: water light blue */
+	padding: 2rem;
+	justify-content: flex-end;
+	width: 30rem;
+	height: 30rem;
+	color: #333; /* White text for contrast */
+	overflow-y: auto; /* Scroll if content overflows */
+}
